@@ -1,0 +1,151 @@
+
+Typ                      geprüft  verschieden  Umfang
+L1_auswerten                  20           20  Stichprobe
+L1_belegung                   20           20  Stichprobe
+L0_junktor                    20           11  alle 18 Varianten
+L0_junktor_zeile              20            4  alle 4 Varianten
+L0_quantor                    20           20  Stichprobe
+L1_zeilen                     20            5  alle 5 Varianten
+L1_modelle                    20           20  Stichprobe
+L1_implikation                20            4  alle 4 Varianten
+L2_gesetze                    20            5  Stichprobe
+L2_tautologie_gesetz          20            9  alle 12 Varianten
+L3_vollstaendig               20            2  Stichprobe, Sätze allgemein bewiesen
+L3_anzahl                     20            3  alle 3 Varianten
+L3_ausdruecken                20            3  Stichprobe
+L4_klasse                     20           20  Stichprobe
+L4_folgerung                  20            7  alle 8 Varianten
+L5_quantoren                  20           18  Stichprobe
+L5_verteilen                  20            8  alle 12 Varianten, Sätze allgemein bewiesen
+L5_negation                   20           11  alle 4 Varianten, Sätze allgemein bewiesen
+M1_beschreiben                20           16  alle 52 Varianten
+M1_element                    20           20  Stichprobe
+M1_potenzmenge_klein          20            9  alle 9 Varianten
+M2_operation                  20           20  Stichprobe
+M2_element                    20           20  Stichprobe
+M2_anzahl                     20           20  Stichprobe
+M3_gesetz                     20           11  alle 13 Varianten, Sätze allgemein bewiesen
+M3_logik                      20            5  alle 20 Varianten, Sätze allgemein bewiesen
+M4_produkt                    20           20  Stichprobe
+M4_paar                       20           19  Stichprobe
+M4_potenz_produkt             20           17  Stichprobe, Sätze allgemein bewiesen
+M2_venn_lesen                 20            1  Stichprobe
+M2_venn_klick                 20           15  Stichprobe
+M5_potenzmenge                20            6  alle 7 Varianten
+M5_binom                      20           12  alle 21 Varianten
+M5_sieb                       20           20  Stichprobe, Sätze allgemein bewiesen
+M5_sieb_vorzeichen            20           10  Stichprobe
+M5_sieb_alltag                20           20  Stichprobe, Sätze allgemein bewiesen
+M5_sieb_zahlen                20           11  alle 30 Varianten
+R1_eigenschaft                20           20  Stichprobe
+R1_klassen                    20           14  alle 40 Varianten
+R1_anzahl                     20           13  alle 20 Varianten
+R2_eigenschaft                20           20  Stichprobe
+R2_beispiel                   20           12  alle 30 Varianten, Sätze allgemein bewiesen
+R3_abzaehlbar                 20            9  alle 10 Varianten, Sätze allgemein bewiesen
+R4_komp_menge                 20           20  Stichprobe
+R4_komp_element               20           20  Stichprobe
+R4_komp_anzahl                20           20  Stichprobe
+R5_paar_eigenschaft           20           10  alle 36 Varianten, Sätze allgemein bewiesen
+R5_paar_partner               20           19  Stichprobe
+R4_umkehr                     20           19  Stichprobe
+R4_umkehr_element             20           20  Stichprobe
+R4_komp_selbst                20           20  Stichprobe
+R4_komp_zeuge                 20           20  Stichprobe
+R6_mod                        20           19  Stichprobe
+R6_gleiche_klasse             20           20  Stichprobe
+R6_klasse                     20           12  alle 18 Varianten, Sätze allgemein bewiesen
+R6_klassen_anzahl             20           19  Stichprobe
+R2_zuordnung                  20           20  Stichprobe
+M1_schreibweise               20            7  alle 24 Varianten, Sätze allgemein bewiesen
+L2_vereinfachen               20            6  alle 9 Varianten
+R3_hilbert                    20           19  Stichprobe
+B1_kontraposition             20           12  alle 2 Varianten
+B1_gegenbeispiel              20            5  alle 6 Varianten
+A4_euklid                     20           20  Stichprobe
+A4_euklid_ggt                 20           20  Stichprobe
+B3_reste                      20            8  Stichprobe, Sätze allgemein bewiesen
+B3_teiler                     20           15  alle 45 Varianten, Sätze allgemein bewiesen
+B4_schubfach                  20           10  alle 21 Varianten, Sätze allgemein bewiesen
+B5_formel                     20            4  Stichprobe, Sätze allgemein bewiesen
+B5_wert                       20           11  alle 12 Varianten
+B6_rekursion                  20           17  alle 80 Varianten
+B6_fib                        20           10  alle 18 Varianten
+A1_eigenschaft                20           18  alle 48 Varianten
+A1_neutral                    20           15  alle 51 Varianten
+A2_inverses                   20           17  Stichprobe
+A2_ordnung                    20           18  Stichprobe
+A2_gruppe                     20           16  alle 42 Varianten
+A3_koerper                    20           10  alle 20 Varianten
+A3_gleichung                  20           20  Stichprobe
+A4_ggt                        20           20  Stichprobe
+A4_potenz                     20           15  alle 36 Varianten
+A2_ist_gruppe                 20           10  alle 14 Varianten, Sätze allgemein bewiesen
+A2_welche_gruppe              20            1  Stichprobe, Sätze allgemein bewiesen
+A2_axiom_verletzt             20            7  alle 9 Varianten, Sätze allgemein bewiesen
+A2_neutral_inverses           20           15  Stichprobe, Sätze allgemein bewiesen
+A2_zusammengesetzt            20           12  Stichprobe
+A2_tafel                      20           20  Stichprobe
+G1_ungerade                   20           20  Stichprobe
+G1_grad                       20           20  Stichprobe
+G1_zeichnung                  20           20  Stichprobe
+G4_kantenmenge                20            1  Stichprobe
+G4_kante_drin                 20           13  Stichprobe
+G4_vollstaendig               20           10  alle 12 Varianten
+G4_kreis                      20           15  alle 28 Varianten
+G4_gradfolge                  20           16  Stichprobe, Sätze allgemein bewiesen
+A6_zn_stern                   20            6  alle 7 Varianten
+A6_inverses_mult              20           10  alle 33 Varianten
+G1_teilerfremd                20           11  alle 16 Varianten
+G2_euler                      20           19  Stichprobe
+G2_bipartit                   20           19  Stichprobe
+G3_baum                       20           19  Stichprobe
+G3_planar                     11           10  Stichprobe, 9 Aufgaben nicht formalisiert
+M5_sieb_einsetzen             20           19  Stichprobe
+M5_sieb_umstellen             20           20  Stichprobe
+M1_intervall                  20           19  Stichprobe
+M2_disjunkt                   20           19  Stichprobe
+M4_alltag                     20           14  Stichprobe
+R1_abschluss                  20           20  Stichprobe
+R2_umkehrfunktion             20           18  Stichprobe
+B4_kisten                     20           18  Stichprobe
+B5_startwert                  20           12  Stichprobe
+G4_adjazenz                   20           20  Stichprobe
+G4_komplement                 20           20  Stichprobe
+G2_farben                     20           18  Stichprobe
+G5_isomorph                   20           20  Stichprobe
+L1_tabelle                    20           20  Stichprobe
+L4_detektiv                   20           20  Stichprobe
+L4_detektiv_schritte          20           20  Stichprobe
+L4_gatter                     20           12  Stichprobe
+L4_schaltung                  20           12  Stichprobe
+zusätzlich: Behauptungen in B5_beweis: 8
+zusätzlich: Behauptungen in B5_ordnen: 4
+zusätzlich: falsche Optionen in L1_satz_formel: 20
+zusätzlich: falsche Optionen in L1_formel_satz: 20
+bewusst ausgenommen: „Alle Pferde haben dieselbe Farbe.“ – Scherzbeweis über Pferde; das Spiel fragt nur nach dem Fehler im Induktionsschritt
+
+119 von 138 Typen geprüft. Nicht geprüft:
+  L0_sprech            Begriffsfrage: Name und umgangssprachliche Beschreibung
+  M1_sprech            Begriffsfrage: Name und umgangssprachliche Beschreibung
+  R1_sprech            Begriffsfrage: Name und umgangssprachliche Beschreibung
+  B1_sprech            Begriffsfrage: Name und umgangssprachliche Beschreibung
+  G1_sprech            Begriffsfrage: Name und umgangssprachliche Beschreibung
+  A1_sprech            Begriffsfrage: Name und umgangssprachliche Beschreibung
+  L0_aussage           Sprachfrage: Ist ein deutscher Satz eine Aussage?
+  L0_begriff           Definitionsfrage in Worten
+  L1_satz_formel       Übersetzung deutscher Satz → Formel ist nicht formal (Zusatzprüfung: falsche Formeln sind nicht äquivalent)
+  L1_formel_satz       Übersetzung Formel → deutscher Satz ist nicht formal (Zusatzprüfung: falsche Sätze haben nicht äquivalente Formeln)
+  B2_luecke            Lücke in einem Beweistext
+  B2_beweisart         Frage nach dem Vorgehen einer Beweisart
+  B5_beweis            Bewertet wird ein Beweistext, nicht die Aussage (Zusatzprüfung: Wahrheit der Behauptungen)
+  B5_schritt           Begriffsfrage zum Aufbau der Induktion
+  B5_ordnen            Reihenfolge von Beweisschritten (Zusatzprüfung: Wahrheit der Behauptungen)
+  B2_ordnen            Reihenfolge von Beweisschritten
+  A2_axiom_formel      Definitionsfrage: Name und Wortlaut eines Axioms
+  A7_koerper_begriff   Begriffsfragen in Worten
+  G3_modell            Modellierung eines Alltagstextes
+
+Axiome: Classical.choice, Quot.sound, propext
+2371 Aufgaben, 4525 verschiedene Sätze, 0 abgelehnt (27 s)
+Alle Sätze bewiesen.

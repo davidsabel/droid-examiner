@@ -1,0 +1,857 @@
+{
+ "hund": [
+  93,
+  140,
+  1
+ ],
+ "vogel": [
+  105,
+  140,
+  1
+ ],
+ "vogel_flug": [
+  149,
+  140,
+  1
+ ],
+ "drohne": [
+  216,
+  140,
+  1
+ ],
+ "katze": [
+  218,
+  140,
+  1
+ ],
+ "katze_spielt": [
+  119,
+  140,
+  1
+ ],
+ "teleporter": [
+  161,
+  200,
+  1
+ ],
+ "rennauto": [
+  226,
+  200,
+  1
+ ],
+ "trampolin": [
+  319,
+  160,
+  1
+ ],
+ "pokal": [
+  269,
+  400,
+  1
+ ],
+ "rentier": [
+  208,
+  140,
+  1
+ ],
+ "schneemann": [
+  106,
+  160,
+  1
+ ],
+ "osterhase": [
+  153,
+  140,
+  1
+ ],
+ "osterei_1": [
+  61,
+  90,
+  1
+ ],
+ "osterei_2": [
+  58,
+  90,
+  1
+ ],
+ "osterei_3": [
+  69,
+  90,
+  1
+ ],
+ "osterei_4": [
+  58,
+  90,
+  1
+ ],
+ "bug": [
+  223,
+  200,
+  8
+ ],
+ "ben_laufen": [
+  121,
+  200,
+  8
+ ],
+ "mia_laufen": [
+  110,
+  200,
+  8
+ ],
+ "sam_laufen": [
+  119,
+  200,
+  8
+ ],
+ "alex_laufen": [
+  115,
+  200,
+  8
+ ],
+ "lea_laufen": [
+  89,
+  200,
+  8
+ ],
+ "kim_laufen": [
+  115,
+  200,
+  8
+ ],
+ "ben_jubeln": [
+  115,
+  200,
+  8
+ ],
+ "turi_laufen": [
+  115,
+  200,
+  8
+ ],
+ "turi_winken": [
+  158,
+  200,
+  8
+ ],
+ "biber_laufen": [
+  200,
+  200,
+  8
+ ],
+ "biber_jubeln": [
+  172,
+  200,
+  8
+ ],
+ "kim_lachen": [
+  93,
+  200,
+  8
+ ],
+ "ben_jubeln_weihnacht": [
+  104,
+  200,
+  8
+ ],
+ "ben_jubeln_ostern": [
+  110,
+  200,
+  8
+ ],
+ "kim_lachen_weihnacht": [
+  91,
+  200,
+  8
+ ],
+ "kim_lachen_ostern": [
+  100,
+  200,
+  8
+ ],
+ "ben_weihnacht": [
+  122,
+  200,
+  8
+ ],
+ "ben_ostern": [
+  117,
+  200,
+  8
+ ],
+ "mia_weihnacht": [
+  115,
+  200,
+  8
+ ],
+ "mia_ostern": [
+  117,
+  200,
+  8
+ ],
+ "sam_weihnacht": [
+  126,
+  200,
+  8
+ ],
+ "sam_ostern": [
+  122,
+  200,
+  8
+ ],
+ "alex_weihnacht": [
+  116,
+  200,
+  8
+ ],
+ "alex_ostern": [
+  101,
+  200,
+  8
+ ],
+ "lea_weihnacht": [
+  108,
+  200,
+  8
+ ],
+ "lea_ostern": [
+  109,
+  200,
+  8
+ ],
+ "kim_weihnacht": [
+  111,
+  200,
+  8
+ ],
+ "kim_ostern": [
+  109,
+  200,
+  8
+ ],
+ "laufen": [
+  123,
+  200,
+  8
+ ],
+ "jubeln": [
+  172,
+  200,
+  8
+ ],
+ "stolpern": [
+  196,
+  200,
+  8
+ ],
+ "kopfrauchen": [
+  130,
+  200,
+  8
+ ],
+ "winken": [
+  145,
+  200,
+  8
+ ],
+ "fliegen": [
+  157,
+  200,
+  8
+ ],
+ "denken": [
+  91,
+  200,
+  1
+ ],
+ "traurig": [
+  119,
+  200,
+  1
+ ],
+ "gluehbirne": [
+  112,
+  200,
+  8
+ ],
+ "tafel": [
+  181,
+  200,
+  8
+ ],
+ "rechnen": [
+  112,
+  200,
+  8
+ ],
+ "lupe": [
+  139,
+  200,
+  8
+ ],
+ "streber": [
+  106,
+  200,
+  8
+ ],
+ "droide_cowboy": [
+  138,
+  200,
+  8
+ ],
+ "droide_astronaut": [
+  129,
+  200,
+  8
+ ],
+ "droide_detektiv": [
+  144,
+  200,
+  8
+ ],
+ "droide_punk": [
+  127,
+  200,
+  8
+ ],
+ "droide_zauberer": [
+  165,
+  200,
+  8
+ ],
+ "droide_surfer": [
+  164,
+  200,
+  8
+ ],
+ "droide_disco70": [
+  133,
+  200,
+  8
+ ],
+ "droide_rasta": [
+  139,
+  200,
+  8
+ ],
+ "droide_blues": [
+  142,
+  200,
+  8
+ ],
+ "droide_dirigent_frack": [
+  143,
+  200,
+  8
+ ],
+ "droide_weihnacht": [
+  141,
+  200,
+  8
+ ],
+ "droide_weihnacht_jubeln": [
+  148,
+  200,
+  8
+ ],
+ "droide_ostern": [
+  128,
+  200,
+  8
+ ],
+ "droide_ostern_jubeln": [
+  143,
+  200,
+  8
+ ],
+ "kim": [
+  110,
+  200,
+  8
+ ],
+ "idee": [
+  72,
+  200,
+  1
+ ],
+ "moonwalk": [
+  98,
+  200,
+  8
+ ],
+ "droide_tango": [
+  172,
+  200,
+  8
+ ],
+ "breakdance": [
+  160,
+  200,
+  8
+ ],
+ "tanzen": [
+  154,
+  200,
+  8
+ ],
+ "headbangen": [
+  151,
+  200,
+  8
+ ],
+ "tanzpaar_glitzer": [
+  180,
+  200,
+  8
+ ],
+ "studi_kim_breakdance": [
+  159,
+  200,
+  8
+ ],
+ "studi_ben_breakdance": [
+  159,
+  200,
+  8
+ ],
+ "kim_gruss": [
+  87,
+  200,
+  8
+ ],
+ "mia_gruss": [
+  79,
+  200,
+  8
+ ],
+ "sam_gruss": [
+  75,
+  200,
+  8
+ ],
+ "ben_gruss": [
+  75,
+  200,
+  8
+ ],
+ "lea_gruss": [
+  64,
+  200,
+  8
+ ],
+ "alex_gruss": [
+  95,
+  200,
+  8
+ ],
+ "elif_laufen": [
+  118,
+  200,
+  8
+ ],
+ "elif_jubeln": [
+  86,
+  200,
+  8
+ ],
+ "elif_weihnacht": [
+  126,
+  200,
+  8
+ ],
+ "elif_ostern": [
+  122,
+  200,
+  8
+ ],
+ "elif_gruss": [
+  78,
+  200,
+  8
+ ],
+ "robin_laufen": [
+  115,
+  200,
+  8
+ ],
+ "robin_jubeln": [
+  85,
+  200,
+  8
+ ],
+ "robin_weihnacht": [
+  118,
+  200,
+  8
+ ],
+ "robin_ostern": [
+  111,
+  200,
+  8
+ ],
+ "robin_gruss": [
+  71,
+  200,
+  8
+ ],
+ "kofi_laufen": [
+  113,
+  200,
+  8
+ ],
+ "kofi_gruss": [
+  96,
+  200,
+  8
+ ],
+ "kofi_jubeln": [
+  101,
+  200,
+  8
+ ],
+ "kofi_weihnacht": [
+  115,
+  200,
+  8
+ ],
+ "kofi_ostern": [
+  119,
+  200,
+  8
+ ],
+ "mei_laufen": [
+  117,
+  200,
+  8
+ ],
+ "mei_gruss": [
+  82,
+  200,
+  8
+ ],
+ "mei_jubeln": [
+  93,
+  200,
+  8
+ ],
+ "mei_weihnacht": [
+  121,
+  200,
+  8
+ ],
+ "mei_ostern": [
+  117,
+  200,
+  8
+ ],
+ "kim_verbeugen": [
+  78,
+  200,
+  8
+ ],
+ "mia_verbeugen": [
+  74,
+  200,
+  8
+ ],
+ "sam_verbeugen": [
+  70,
+  200,
+  8
+ ],
+ "ben_verbeugen": [
+  78,
+  200,
+  8
+ ],
+ "lea_verbeugen": [
+  66,
+  200,
+  8
+ ],
+ "alex_verbeugen": [
+  72,
+  200,
+  8
+ ],
+ "elif_verbeugen": [
+  74,
+  200,
+  8
+ ],
+ "robin_verbeugen": [
+  70,
+  200,
+  8
+ ],
+ "kofi_verbeugen": [
+  78,
+  200,
+  8
+ ],
+ "mei_verbeugen": [
+  74,
+  200,
+  8
+ ],
+ "kim_weihnacht_gruss": [
+  80,
+  200,
+  8
+ ],
+ "kim_ostern_gruss": [
+  110,
+  200,
+  8
+ ],
+ "mia_weihnacht_gruss": [
+  84,
+  200,
+  8
+ ],
+ "mia_ostern_gruss": [
+  95,
+  200,
+  8
+ ],
+ "sam_weihnacht_gruss": [
+  96,
+  200,
+  8
+ ],
+ "sam_ostern_gruss": [
+  102,
+  200,
+  8
+ ],
+ "ben_weihnacht_gruss": [
+  97,
+  200,
+  8
+ ],
+ "ben_ostern_gruss": [
+  106,
+  200,
+  8
+ ],
+ "lea_weihnacht_gruss": [
+  88,
+  200,
+  8
+ ],
+ "lea_ostern_gruss": [
+  100,
+  200,
+  8
+ ],
+ "alex_weihnacht_gruss": [
+  99,
+  200,
+  8
+ ],
+ "alex_ostern_gruss": [
+  100,
+  200,
+  8
+ ],
+ "elif_weihnacht_gruss": [
+  81,
+  200,
+  8
+ ],
+ "elif_ostern_gruss": [
+  102,
+  200,
+  8
+ ],
+ "robin_weihnacht_gruss": [
+  84,
+  200,
+  8
+ ],
+ "robin_ostern_gruss": [
+  90,
+  200,
+  8
+ ],
+ "kofi_weihnacht_gruss": [
+  88,
+  200,
+  8
+ ],
+ "kofi_ostern_gruss": [
+  100,
+  200,
+  8
+ ],
+ "mei_weihnacht_gruss": [
+  89,
+  200,
+  8
+ ],
+ "mei_ostern_gruss": [
+  113,
+  200,
+  8
+ ],
+ "mia_lachen": [
+  81,
+  200,
+  8
+ ],
+ "mia_lachen_weihnacht": [
+  79,
+  200,
+  8
+ ],
+ "mia_lachen_ostern": [
+  85,
+  200,
+  8
+ ],
+ "sam_lachen": [
+  85,
+  200,
+  8
+ ],
+ "sam_lachen_weihnacht": [
+  85,
+  200,
+  8
+ ],
+ "sam_lachen_ostern": [
+  97,
+  200,
+  8
+ ],
+ "ben_lachen": [
+  96,
+  200,
+  8
+ ],
+ "ben_lachen_weihnacht": [
+  89,
+  200,
+  8
+ ],
+ "ben_lachen_ostern": [
+  112,
+  200,
+  8
+ ],
+ "lea_lachen": [
+  88,
+  200,
+  8
+ ],
+ "lea_lachen_weihnacht": [
+  89,
+  200,
+  8
+ ],
+ "lea_lachen_ostern": [
+  111,
+  200,
+  8
+ ],
+ "alex_lachen": [
+  106,
+  200,
+  8
+ ],
+ "alex_lachen_weihnacht": [
+  93,
+  200,
+  8
+ ],
+ "alex_lachen_ostern": [
+  115,
+  200,
+  8
+ ],
+ "elif_lachen": [
+  77,
+  200,
+  8
+ ],
+ "elif_lachen_weihnacht": [
+  84,
+  200,
+  8
+ ],
+ "elif_lachen_ostern": [
+  105,
+  200,
+  8
+ ],
+ "robin_lachen": [
+  91,
+  200,
+  8
+ ],
+ "robin_lachen_weihnacht": [
+  90,
+  200,
+  8
+ ],
+ "robin_lachen_ostern": [
+  92,
+  200,
+  8
+ ],
+ "kofi_lachen": [
+  90,
+  200,
+  8
+ ],
+ "kofi_lachen_weihnacht": [
+  86,
+  200,
+  8
+ ],
+ "kofi_lachen_ostern": [
+  101,
+  200,
+  8
+ ],
+ "mei_lachen": [
+  86,
+  200,
+  8
+ ],
+ "mei_lachen_weihnacht": [
+  84,
+  200,
+  8
+ ],
+ "mei_lachen_ostern": [
+  96,
+  200,
+  8
+ ],
+ "mia_jubeln": [
+  103,
+  200,
+  8
+ ],
+ "sam_jubeln": [
+  116,
+  200,
+  8
+ ],
+ "lea_jubeln": [
+  101,
+  200,
+  8
+ ],
+ "alex_jubeln": [
+  113,
+  200,
+  8
+ ],
+ "kim_jubeln": [
+  104,
+  200,
+  8
+ ]
+}

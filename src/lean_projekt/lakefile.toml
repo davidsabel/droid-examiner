@@ -1,0 +1,8 @@
+# Lean-Projekt für lean_pruefen.py: nur Mathlib, in genau der Version, mit der die Prüfung gelaufen ist.
+# Einmalig:  cd lean_projekt && lake exe cache get
+name = "pruefung"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.32.1"

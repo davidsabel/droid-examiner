@@ -1,0 +1,60 @@
+Aufruf: python lean_pruefen.py --anzahl 20 --saat 0
+Lean (version 4.32.1, x86_64-unknown-linux-gnu, commit f054605aea4b840552cca2e725580bffd1e1b704, Release)
+4525 verschiedene Sätze in 14 Dateien.
+Je Datei: Rückgabewert von Lean (0 = ohne Fehler) und die Ausgabe von Lean, unverändert.
+
+$ lean Pruefung0.lean
+Rückgabewert: 0
+Sätze p0 bis p323 vorhanden. Verwendete AXIOME [propext, Quot.sound, Classical.choice]
+
+$ lean Pruefung1.lean
+Rückgabewert: 0
+Sätze p0 bis p323 vorhanden. Verwendete AXIOME [propext, Quot.sound, Classical.choice]
+
+$ lean Pruefung2.lean
+Rückgabewert: 0
+Sätze p0 bis p323 vorhanden. Verwendete AXIOME [propext, Quot.sound, Classical.choice]
+
+$ lean Pruefung3.lean
+Rückgabewert: 0
+Sätze p0 bis p322 vorhanden. Verwendete AXIOME [propext, Quot.sound, Classical.choice]
+
+$ lean Pruefung4.lean
+Rückgabewert: 0
+Sätze p0 bis p322 vorhanden. Verwendete AXIOME [propext, Quot.sound, Classical.choice]
+
+$ lean Pruefung5.lean
+Rückgabewert: 0
+Sätze p0 bis p322 vorhanden. Verwendete AXIOME [propext, Quot.sound, Classical.choice]
+
+$ lean Pruefung6.lean
+Rückgabewert: 0
+Sätze p0 bis p322 vorhanden. Verwendete AXIOME [propext, Quot.sound, Classical.choice]
+
+$ lean Pruefung7.lean
+Rückgabewert: 0
+Sätze p0 bis p322 vorhanden. Verwendete AXIOME [propext, Quot.sound, Classical.choice]
+
+$ lean Pruefung8.lean
+Rückgabewert: 0
+Sätze p0 bis p322 vorhanden. Verwendete AXIOME [propext, Quot.sound, Classical.choice]
+
+$ lean Pruefung9.lean
+Rückgabewert: 0
+Sätze p0 bis p322 vorhanden. Verwendete AXIOME [propext, Quot.sound, Classical.choice]
+
+$ lean Pruefung10.lean
+Rückgabewert: 0
+Sätze p0 bis p322 vorhanden. Verwendete AXIOME [propext, Quot.sound, Classical.choice]
+
+$ lean Pruefung11.lean
+Rückgabewert: 0
+Sätze p0 bis p322 vorhanden. Verwendete AXIOME [propext, Quot.sound, Classical.choice]
+
+$ lean Pruefung12.lean
+Rückgabewert: 0
+Sätze p0 bis p322 vorhanden. Verwendete AXIOME [propext, Quot.sound, Classical.choice]
+
+$ lean Pruefung13.lean
+Rückgabewert: 0
+Sätze p0 bis p322 vorhanden. Verwendete AXIOME [propext, Quot.sound, Classical.choice]

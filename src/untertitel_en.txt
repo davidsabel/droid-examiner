@@ -1,0 +1,348 @@
+# Englische Untertitel der Song-Videos: je Song "## Dateiname", dann genau eine Zeile je deutscher Liedzeile
+# (deutsche Zeilen mit Zeiten: ../ressourcen/skins/droiden/comics/<Song>/ton/01_1.json). Danach: untertitel_bauen.py
+## 11-02_siebformel_britpop
+Three sets are standing in a circle, and they overlap,
+M and N and O, and counting them is not so easy, not for me.
+First add up all three sizes, but some elements count more than once,
+because whoever is in two counts twice, and that is not the goal.
+So subtract the sizes of the pairwise intersections: M with N, M with O, N with O,
+but then the middle is gone, oh no, oh no!
+Add back the size of the triple intersection, and everything is fine again,
+that is inclusion–exclusion, it counts with heart and courage!
+Plus, minus, plus, minus, always back and forth,
+alpha one minus alpha two, it's not so hard any more!
+With four sets it goes on, always alternating to the beat,
+add up the sizes of all intersections of i distinct sets and tick them off.
+Add back the size of the triple intersection, and everything is fine again,
+that is inclusion–exclusion, it counts with heart and courage!
+Plus, minus, plus, minus, always back and forth,
+alpha one minus alpha two, it's not so hard any more!
+## 12-03_potenzmenge_techno
+Power set. Power set.
+Take a set with n elements,
+form all the subsets, never stopping.
+The empty set is included,
+and the whole set too. There you go!
+Two to the n! Two to the n!
+Every element: in or out!
+Two to the n! Two to the n!
+Power set, the house is full, off home you go!
+Three elements, eight subsets,
+zero, one, two, three, we count the sets.
+Yes or no, zero or one,
+every subset has its bit string. Not one is missing, not one!
+Two to the n! Two to the n!
+Every element: in or out!
+Two to the n! Two to the n!
+Power set, the house is full, off home you go!
+## 13-04_de_morgan_metal
+De Morgan! De Morgan!
+From the depths of logic a law is rising,
+the complement of the union steps forward!
+Not (M or N), so it was written,
+becomes not M and not N, and so it has remained!
+DE MORGAN! OR turns into AND!
+DE MORGAN! The complement proclaims it!
+The intersection becomes a union, the world turns upside down,
+flip the symbols, you won't get it out of your head!
+And the complement of the intersection, hear the thunder,
+is the union of the complements, everywhere!
+In the Venn diagram the area is ablaze,
+logic and sets, they are just the same!
+DE MORGAN! OR turns into AND!
+DE MORGAN! The complement proclaims it!
+The intersection becomes a union, the world turns upside down,
+flip the symbols, you won't get it out of your head!
+## 14-05_leere_menge_ballade
+I am the empty set, there is nothing inside me,
+they write me with two braces and don't know who I am.
+Cardinality zero, that's what they say about me,
+but listen, I do have a secret, certainly.
+I am a subset of every set, always there,
+no matter how big it is, I am close to you.
+And my power set is not empty,
+for it contains me: one element, no more.
+And if you intersect two sets that share nothing at all,
+then I am the result, I won't be rushed.
+I am a subset of every set, always there,
+no matter how big it is, I am close to you.
+And my power set is not empty,
+for it contains me: one element, no more.
+Empty, but never alone.
+Empty, but never alone.
+## 15-06_kartesisch_synthwave
+Take one element from M, and add one from N,
+make a pair of them, ordered, just like me and you.
+First comes the first, then the second, the order counts,
+M cross N need not equal N cross M. That's what I told you.
+Cartesian product, all the pairs in the night,
+cardinality of M times cardinality of N, that's what the formula does!
+Cartesian product, we're driving through the grid,
+every row, every column, neon light and glitter!
+Three shirts and four pairs of trousers, twelve outfits for the show,
+that is the product formula, it's as easy as that, oh!
+Cartesian product, all the pairs in the night,
+cardinality of M times cardinality of N, that's what the formula does!
+Cartesian product, we're driving through the grid,
+every row, every column, neon light and glitter!
+## 16-07_schubfach_punk
+Ten socks, nine drawers, what's going to happen here?
+At least one drawer gets at least two. I promise you that!
+You can twist it and turn it, there's no way around it,
+the pigeonhole principle, and nobody asks why!
+Pigeonhole! Pigeonhole! More pigeons than room!
+Pigeonhole! Pigeonhole! Two at once!
+n plus one into n holes, one of them has company,
+you'll find that in every maths book!
+Three hundred and seventy people, and the year has fewer days,
+two have their birthday on the same day, this is no game!
+Pigeonhole! Pigeonhole! More pigeons than room!
+Pigeonhole! Pigeonhole! Two at once!
+n plus one into n holes, one of them has company,
+you'll find that in every maths book!
+## 17-widerspruch-krimi
+It was a dark night, the square root of two was a suspect,
+they say it is rational, but I was very suspicious.
+I assume it's true: root two is p over q,
+reduced to lowest terms, just stay calm, I'm listening.
+Contradiction, contradiction, the assumption falls,
+a proof by contradiction that holds the truth!
+Assume the opposite, and then watch it crash,
+contradiction, contradiction, the root is irrational, good night!
+Then p squared equals two q squared, quite clearly,
+so p is even, that is now obvious.
+And then q is even too, both divisible by two, look,
+but we had reduced the fraction, and that's the contradiction, exactly!
+Contradiction, contradiction, the assumption falls,
+a proof by contradiction that holds the truth!
+Assume the opposite, and then watch it crash,
+contradiction, contradiction, the root is irrational, good night!
+## 18-induktion-ska
+Set up the dominoes, one, two, three, four, and more,
+the first one falls, and each one knocks over the next, there you go!
+Base case: A of one, that's what you show first of all,
+then the first domino falls, and you know how to explain it.
+Mathematical induction, dominoes fall down,
+A of n implies A of n plus one, and that's not stupid at all!
+Base case, hypothesis, step, that's the plan,
+and all the dominoes fall, to the end of the line!
+The sum from one to n is n times (n plus one), all divided by two,
+When n equals one, the result is one. The base case is done.
+Add n plus one and work it out with the hypothesis,
+and out comes the formula for n plus one, applause!
+Mathematical induction, dominoes fall down,
+A of n implies A of n plus one, and that's not stupid at all!
+Base case, hypothesis, step, that's the plan,
+and all the dominoes fall, to the end of the line!
+## 19-beispiele-blues
+I've got a formula, baby, n squared plus n plus forty-one,
+I plug in the numbers, zero, one, two, and they're all prime, oh how spicy.
+I calculate up to thirty-nine, always a prime, how lovely,
+I thought that was a proof, but then I had to look further.
+A few examples don't prove it for all n, baby. That's what this blues is saying,
+you need a general argument, or all you have is small talk.
+A single counterexample is enough, and it's all over,
+a few examples don't prove it for all n. That's the sad melody.
+Then came forty-one, baby, and it broke my heart,
+forty-one times forty-three, that's not a prime, I could smell it.
+One counterexample, and the statement is false, such is life,
+I have to prove it in general, or give a counterexample.
+A few examples don't prove it for all n, baby. That's what this blues is saying,
+you need a general argument, or all you have is small talk.
+A single counterexample is enough, and it's all over,
+a few examples don't prove it for all n. That's the sad melody.
+## 20-09_aequivalenz_disco
+On the dance floor of the sets there stands a relation,
+and it has three properties, that is its mission.
+Reflexive: everyone dances with themselves, all alone,
+symmetric: if you dance with me, I'll dance with you too, oh yeah!
+Reflexive, symmetric, transitive, oh oh,
+that is an equivalence relation, just so!
+Reflexive, symmetric, transitive, come here,
+the classes partition the set, it's not hard at all!
+Transitive: if x dances with y and y dances with z,
+then x dances with z as well. That's how the whole set dances.
+The equivalence classes divide up the room,
+every element in exactly one, like a disco dream!
+Reflexive, symmetric, transitive, oh oh,
+that is an equivalence relation, just so!
+Reflexive, symmetric, transitive, come here,
+the classes partition the set, it's not hard at all!
+## 20-fallunterscheidung-latin
+n squared plus n is even, for every n, that is my goal,
+but n can be even or odd, that's the whole game.
+I split it into two cases, and I show it for each case,
+then it always holds, everywhere and everywhere!
+Case one, case two, proof by cases, olé!
+Case one, case two, no case is left over, hey,
+if n is even, if n is odd, I show it, yippee!
+Proof by cases, and the argument's okay!
+Case one: n equals two k, so n times (n plus one) is even,
+case two: n equals two k plus one, then n plus one is even, what a pity!
+In both cases one factor is even, and so is the product,
+that's how I prove it with two cases, the good old way!
+Case one, case two, proof by cases, olé!
+If n is even, if n is odd, I show it, yippee!
+Case one, case two, no case is left over, hey,
+proof by cases, and the argument's okay!
+## 22-11_bijektiv_kpop
+In the cloakroom the coats are hanging on the hooks,
+every coat has exactly one hook, none is left lying around.
+If there are never two on one hook, then it is injective,
+if every hook holds at least one coat, then it's surjective!
+Injective! Surjective! And both at once?
+Bijective, bijective, exactly one on every hook!
+Bijective, bijective, one-to-one and onto, none left out!
+Bijective, bijective, and then you turn it around,
+the inverse function, yes, that's how it goes, boom boom!
+Two x plus three on the real numbers
+is bijective, that's easy to check.
+Bijective, bijective, exactly one on every hook!
+Bijective, bijective, one-to-one and onto, none left out!
+Bijective, bijective, and then you turn it around,
+the inverse function, yes, that's how it goes, boom boom!
+## 24-13_cantor_rockoper
+Infinite, but not all infinities are the same size...
+The natural numbers, you can count them, one, two, three,
+countably infinite, that's how the line goes by.
+But then came Georg Cantor, and he asked a question:
+Is the power set just as big? That was the great torment!
+Cantor's theorem! No surjection
+from M onto the power set, that is the mission!
+Because the set A is laughing at you,
+all x in M that are not in f of x. There's no way out!
+Suppose there were an a such that f of a equals A,
+is a in A? Then it's not! And if it's not, then it is, yes!
+A contradiction, it thunders through the hall,
+the power set of the natural numbers is uncountable!
+Cantor's theorem! No surjection
+from M onto the power set, that is the mission!
+Because the set A is laughing at you,
+all x in M that are not in f of x. There's no way out!
+## 40-wahrheitstafel-polka
+Two statements, A and B, they can be true or false,
+so the table has four rows, that's how you work it out, no nonsense.
+Zero zero, zero one, one zero, one one, list them all in turn,
+and for every connective you fill in the column, without fear.
+Truth table, truth table, row by row, one, two, three,
+true and false and false and true, logic is here too!
+Truth table, truth table, we're swaying to the beat,
+and in the end there's the column, and the result is exact!
+AND is true exactly when both are true, so keep that rule in mind,
+OR is true if at least one is true, that fills the column too.
+With n variables the table has two to the n rows, look,
+with three there are already eight, now everybody knows that!
+NOT flips the truth value: true becomes false and false becomes true,
+the arrow is only false if true points to false, of course!
+The double arrow is true when both truth values match, column done!
+five connective columns, what a great truth table!
+Truth table, truth table, row by row, one, two, three,
+true and false and false and true, logic is here too!
+Truth table, truth table, we're swaying to the beat,
+and in the end there's the column, and the result is exact!
+## 41-implikation-country
+My grandpa always said: if it rains, the road gets wet,
+that is the implication, my boy, and I enjoy it.
+If it rains and the road is wet, then the sentence is quite true,
+if it rains but the road stays dry, then it is false, quite clearly.
+From a contradiction, anything follows, ex falso quodlibet,
+if the premise is false, the implication is true, whether the conclusion is true or false!
+A implies B is only false if A is true and B is false, look,
+in all other cases it's true, never forget that!
+And if it doesn't rain at all, my boy, the sentence is still true,
+whether the road is wet or not, that doesn't matter then, of course.
+A implies B is the same as not A or B, you can write it that way too,
+that's my grandpa's logic, by old cowboy custom.
+From a contradiction, anything follows, ex falso quodlibet,
+if the premise is false, the implication is true, whether the conclusion is true or false!
+A implies B is only false if A is true and B is false, look,
+in all other cases it's true, never forget that!
+## 42-graphen-pop
+A graph has vertices, those are points, no matter how many,
+and edges, those are lines that connect, that is the goal.
+The degree of v is the number of edges at that point,
+add up all the degrees: twice the number of edges. That's the reason!
+Vertices, edges, we're connecting tonight,
+every edge counts twice, Euler already thought of that!
+Vertices, edges, dance with me in the graph,
+planar, bipartite, we never behave!
+Planar means you can draw it and no edges cross,
+K five can't be drawn without crossings. There's no way around it.
+Bipartite, two teams, left and right, that's how the party is built,
+every edge runs between the teams. No odd cycles, shout it loud!
+Vertices, edges, we're connecting tonight,
+every edge counts twice, Euler already thought of that!
+Vertices, edges, dance with me in the graph,
+planar, bipartite, we never behave!
+## 43-koenigsberg-shanty
+In Königsberg on the Pregel there are seven bridges, ho,
+we want to cross each one once and get back to the start, but how?
+People walked by day and night, but nobody managed it,
+then Euler had the idea, with graphs and with vigour.
+Hey ho, the Euler tour, every edge just once,
+if every vertex degree is even, the whole tour works out!
+Hey ho, the Euler tour, the graph must be connected,
+in Königsberg there are odd degrees, and the tour falls through!
+The islands and the banks are the vertices, ho, ho,
+the bridges are the edges, and that's how we count them.
+Every vertex has odd degree, three, three, three and five,
+so there is no Euler tour, and that is Euler's trump card!
+An Euler trail uses every edge once, but needn't end where it began,
+if it's open, its distinct endpoints are the only two vertices of odd degree, hey!
+The Euler tour is closed, you arrive back at the start,
+then all degrees are even, and Königsberg has four odd ones, man!
+Hey ho, the Euler tour, every edge just once,
+if every vertex degree is even, the whole tour works out!
+Hey ho, the Euler tour, the graph must be connected,
+in Königsberg there are odd degrees, and the tour falls through!
+## 44-handshake-funk
+Everybody at the party shakes hands, hey, hey,
+every handshake has two hands, that's the trick, okay.
+Count each person's handshakes. That's their vertex degree,
+and the sum is twice the number of edges, as everyone knows.
+Handshake, handshake, the sum of the degrees is even,
+twice the number of edges, baby, that's a fact!
+Handshake, handshake, shake that hand in the groove,
+the number of odd-degree vertices is even, that's the move!
+The sum over all vertices of the degree of v
+equals twice the number of edges, exactly.
+And because the sum is even, no matter how you turn it,
+there's an even number of vertices with odd degree!
+Handshake, handshake, the sum of the degrees is even,
+twice the number of edges, baby, that's a fact!
+Handshake, handshake, shake that hand in the groove,
+the number of odd-degree vertices is even, that's the move!
+## 45-baeume-lagerfeuer
+A tree is a graph, connected, without cycles,
+in the forest of computer science everyone knows what it's called.
+From every vertex to every vertex there is exactly one path,
+not two and not none either, that's the tree, look.
+The edge count is the vertex count minus one, I sing it by the campfire,
+a tree with n vertices has n minus one edges here!
+Remove one edge, and it splits into two components,
+add one, and there is a cycle!
+Start with one vertex, then attach the next one to it,
+with every new edge comes a new vertex.
+So the tree grows, leaf by leaf, into the evening glow,
+and there must always be one edge fewer than vertices.
+The edge count is the vertex count minus one, I sing it by the campfire,
+a tree with n vertices has n minus one edges here!
+Remove one edge, and it splits into two components,
+add one, and there is a cycle!
+## 47-euklid-hiphop
+Yo, the gcd of a and b, how do I find it fast?
+Euclid knew the trick back in ancient times, what a mind.
+Divide a by b, take the remainder, and do it again,
+b by the remainder, and so on, until the remainder is zero, bro!
+Euclid, Euclid, divide with remainder, on and on,
+the last remainder that's not zero is the gcd, how cheerful!
+Euclid, Euclid, Bézout is in on it too,
+For some integers x and y, the gcd is a times x plus b times y, one, two, three!
+Forty-eight and eighteen: forty-eight is two times eighteen plus twelve,
+eighteen is one times twelve plus six, and twelve is two times six, I'll help.
+The remainder is zero, and six is the gcd, check it out,
+the last remainder that's not zero is the gcd, how cheerful!
+and back-substitution gives Bézout's identity. That's the sound!
+Euclid, Euclid, divide with remainder, on and on,
+Euclid, Euclid, Bézout is in on it too,
+For some integers x and y, the gcd is a times x plus b times y, one, two, three!
