@@ -11,7 +11,7 @@ import sprache
 # Texte im Programm, die in beiden Sprachen gleich sind (Namen, Formeln, Lean-Ausdrücke, Tastatur, interne Schlüssel)
 GLEICH = ("prefers-color", "factorial", "QWERTZ", "ASDFG", "YXCV", "data:image", "Draußen", "Die", "Das", "Es", "Generatoren", "distM", "([ℤKC])",
           "AEVRK", "AEK", "ABC", "ABB", "MOONWALK", "BREAKDANCE", "HEADBANGING", "DISCO FEVER", "FREESTYLE", "BULL", "DING", "Konami", "TUT",
-          "Gamified Exam Training", "für Deutsch")
+          "Gamified Exam Training", "für Deutsch", "document.createElement")
 
 
 class Englisch(unittest.TestCase):

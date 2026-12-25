@@ -2587,3 +2587,21 @@ English · tap for Deutsch	English · tap for Deutsch
 Deutsch · tap for English	Deutsch · tap for English
 Sprache / Language	Sprache / Language
 2,5 ∈ (1, 3)	2.5 ∈ (1, 3)
+Das ist keine Spielstand-Datei.	This is not a save file.
+Die Datei ist beschädigt oder wurde verändert.	The file is damaged or has been modified.
+Spielstand	Save file
+als Datei speichern oder laden (Browserwechsel)	save or load your progress as a file (switching browsers)
+Spielstand speichern⏎als Datei herunterladen	Save progress⏎download as a file
+Spielstand laden⏎aus einer Datei	Load progress⏎from a file
+Ja, übernehmen	Yes, replace
+Nein, abbrechen	No, cancel
+Die Datei wurde heruntergeladen. Im anderen Browser: Optionen → Spielstand → laden.	The file has been downloaded. In the other browser: Options → Save file → load.
+Speichern hat nicht geklappt.	Saving did not work.
+Datei auswählen …	Choose a file …
+Keine Datei gefunden: {}	No file found: {}
+Laden hat nicht geklappt.	Loading did not work.
+Gefunden: {}, {} Sterne, {} Bits.⏎Deinen jetzigen Spielstand damit ersetzen?	Found: {}, {} stars, {} bits.⏎Replace your current progress with it?
+ohne Namen	no name
+Spielstand übernommen.	Progress loaded.
+Abgebrochen, dein Spielstand ist unverändert.	Cancelled, your progress is unchanged.
+Dein Fortschritt liegt im Browser. Für einen anderen Browser oder ein anderes Gerät: hier als Datei speichern und dort wieder laden.	Your progress is stored in this browser. For another browser or device: save it here as a file and load it there.

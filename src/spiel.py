@@ -641,6 +641,46 @@ class Speicher:
         except Exception:
             pass
 
+    # Spielstand als Datei (Browser- oder Gerätewechsel). Der gespeicherte Stand selbst bleibt unverändert.
+    DATEI_NAME = "droid-examiner-spielstand.json"
+    NICHT_MITNEHMEN = ("god",)                             # God Mode hängt an Adresse bzw. Gerät, nicht am Spielstand
+
+    @staticmethod
+    def _pruefsumme(daten):
+        return hashlib.sha256(("droid-examiner/" + json.dumps(daten, sort_keys=True)).encode()).hexdigest()[:24]
+
+    def als_datei(self):
+        """Text der Spielstand-Datei."""
+        daten = {k: v for k, v in self.d.items() if k not in self.NICHT_MITNEHMEN}
+        return json.dumps({"spiel": "droid-examiner", "version": 1, "daten": daten,
+                           "pruefsumme": self._pruefsumme(daten)}, ensure_ascii=False)
+
+    @classmethod
+    def datei_lesen(cls, text):
+        """Prüft eine Spielstand-Datei und gibt die Daten zurück; ValueError, wenn sie nicht passt."""
+        try:
+            roh = json.loads(text)
+        except Exception:
+            raise ValueError("Das ist keine Spielstand-Datei.")
+        if not isinstance(roh, dict) or roh.get("spiel") != "droid-examiner" or not isinstance(roh.get("daten"), dict):
+            raise ValueError("Das ist keine Spielstand-Datei.")
+        if roh.get("pruefsumme") != cls._pruefsumme(roh["daten"]):
+            raise ValueError("Die Datei ist beschädigt oder wurde verändert.")
+        daten = roh["daten"]
+        for k, leer in cls.LEER.items():                      # Grundfelder müssen den richtigen Typ haben
+            if k in daten and leer is not None and not isinstance(daten[k], type(leer)):
+                raise ValueError("Die Datei ist beschädigt oder wurde verändert.")
+        return {k: v for k, v in daten.items() if k not in cls.NICHT_MITNEHMEN}
+
+    def uebernehmen(self, daten):
+        """Ersetzt den Spielstand vollständig durch die geprüften Daten einer Datei."""
+        god = self.d.get("god", False)
+        self.d = dict(self.LEER)
+        self.d.update(daten)
+        self.d["god"] = god
+        self.umstellen()
+        self.sichern()
+
     # Lernstand: Leitner-Kästchen 0 … 4 je Aufgabentyp
     def box(self, gid):
         return self.d["box"].get(gid, 0)
@@ -9188,6 +9228,8 @@ class Menue(Szene):
                  self.sprache_um, (47, 168, 79)),
                 ("Spielername", f"{name} – steht auf deinen Urkunden",
                  lambda: app.wechsel(NamenEingabe(app)), (138, 79, 209)),
+                ("Spielstand", "als Datei speichern oder laden (Browserwechsel)",
+                 lambda: app.wechsel(SpielstandDatei(app)), (190, 110, 40)),
                 ("Tutorial", "Steuerung und Spielprinzip nochmal üben", lambda: app.wechsel(Tutorial(app)), (47, 111, 220)),
                 ("Intro", "Den Trailer nochmal ansehen", lambda: app.wechsel(Studio(app, lambda: app.wechsel(Intro(app)))), NAVY)] + \
             ([("Siegerehrung", "Pokal und Abspann nochmal ansehen", lambda: app.wechsel(Finale(app)), (190, 140, 20))]
@@ -9350,6 +9392,111 @@ class Lautstaerke(Szene):
             kn.farbe = GRUEN if i == stil else GRAU
             kn.zeichnen(s, self.app.ein)
         blit_txt(s, self.BESCHREIBUNG[k.stil], 22, (W / 2, 590), NAVY, "fett", "midtop")
+
+
+class SpielstandDatei(Szene):
+    """Spielstand als Datei speichern bzw. aus einer Datei laden (mit Nachfrage vor dem Überschreiben)."""
+
+    def __init__(self, app):
+        super().__init__(app)
+        self.meldung, self.neu = "", None
+        self.aufbauen()
+
+    def aufbauen(self):
+        self.knoepfe = [Knopf((20, 20, 150, 60), "◀ Zurück", self.zurueck, GRAU, 24, taste=(pygame.K_ESCAPE,))]
+        if self.neu is None:
+            self.knoepfe += [Knopf((W / 2 - 410, 300, 390, 110), "Spielstand speichern\nals Datei herunterladen",
+                                   self.speichern, GRUEN, 28),
+                             Knopf((W / 2 + 20, 300, 390, 110), "Spielstand laden\naus einer Datei", self.laden,
+                                   (47, 111, 220), 28)]
+        else:
+            self.knoepfe += [Knopf((W / 2 - 410, 420, 390, 90), "Ja, übernehmen", self.uebernehmen, ROT, 28),
+                             Knopf((W / 2 + 20, 420, 390, 90), "Nein, abbrechen", self.abbrechen, GRAU, 28)]
+
+    def pfad(self):
+        return os.path.join(os.path.expanduser("~"), Speicher.DATEI_NAME)
+
+    def speichern(self):
+        text = self.app.sp.als_datei()
+        try:
+            if WEB:
+                import platform
+                platform.window.eval("(t => { const a = document.createElement('a');"
+                                     " a.href = URL.createObjectURL(new Blob([t], {type: 'application/json'}));"
+                                     f" a.download = {json.dumps(Speicher.DATEI_NAME)}; a.click(); }})({json.dumps(text)})")
+                self.meldung = "Die Datei wurde heruntergeladen. Im anderen Browser: Optionen → Spielstand → laden."
+            else:
+                with open(self.pfad(), "w", encoding="utf-8") as f:
+                    f.write(text)
+                self.meldung = f"Gespeichert: {self.pfad()}"
+        except Exception:
+            self.meldung = "Speichern hat nicht geklappt."
+
+    def laden(self):
+        try:
+            if WEB:
+                import platform
+                platform.window.eval("window.dsDatei = null; (() => { const i = document.createElement('input');"
+                                     " i.type = 'file'; i.accept = '.json,application/json';"
+                                     " i.onchange = () => { const f = i.files[0]; if (!f) return;"
+                                     " f.text().then(t => { window.dsDatei = t; }); }; i.click(); })()")
+                self.meldung = "Datei auswählen …"
+            else:
+                with open(self.pfad(), encoding="utf-8") as f:
+                    self.pruefen(f.read())
+        except FileNotFoundError:
+            self.meldung = f"Keine Datei gefunden: {self.pfad()}"
+        except Exception:
+            self.meldung = "Laden hat nicht geklappt."
+
+    def pruefen(self, text):
+        try:
+            self.neu = Speicher.datei_lesen(text)
+            n = self.neu
+            sterne = sum(v for v in n.get("sterne", {}).values() if isinstance(v, int))
+            self.meldung = (f"Gefunden: {n.get('name') or 'ohne Namen'}, {sterne} Sterne, {n.get('bits', 0)} Bits.\n"
+                            "Deinen jetzigen Spielstand damit ersetzen?")
+        except ValueError as f:
+            self.neu, self.meldung = None, str(f)
+        self.aufbauen()
+
+    def uebernehmen(self):
+        self.app.sp.uebernehmen(self.neu)
+        sprache.AN[0] = self.app.sp.d.get("sprache") == "en"
+        self.neu, self.meldung = None, "Spielstand übernommen."
+        self.aufbauen()
+
+    def abbrechen(self):
+        self.neu, self.meldung = None, "Abgebrochen, dein Spielstand ist unverändert."
+        self.aufbauen()
+
+    def zurueck(self):
+        self.app.wechsel(Menue(self.app, "optionen"))
+
+    def update(self, dt):
+        super().update(dt)
+        if WEB:
+            try:
+                import platform
+                t = platform.window.dsDatei
+                if t is not None and str(t) not in ("null", "undefined"):
+                    platform.window.dsDatei = None
+                    self.pruefen(str(t))
+            except Exception:
+                pass
+        knoepfe_pruefen(self.knoepfe, self.app.ein, self.app.klang)
+
+    def zeichnen(self, s):
+        himmel(s, (47, 111, 220), self.t * 30)
+        blit_txt(s, "Spielstand", 54, (W // 2, 18), schrift_farbe(), "titel", "midtop")
+        textblock(s, "Dein Fortschritt liegt im Browser. Für einen anderen Browser oder ein anderes Gerät:"
+                  " hier als Datei speichern und dort wieder laden.", 26, pygame.Rect(W / 2 - 420, 130, 840, 120),
+                  schrift_farbe(), True)
+        if self.meldung:
+            textblock(s, self.meldung, 26, pygame.Rect(W / 2 - 440, 540 if self.neu is None else 300, 880, 110),
+                      schrift_farbe(), True)
+        for k in self.knoepfe:
+            k.zeichnen(s, self.app.ein)
 
 
 class NamenEingabe(Szene):
